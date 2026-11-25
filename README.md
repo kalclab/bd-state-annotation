@@ -2,9 +2,12 @@
 
 Code and a small de-identified data sample accompanying our paper on a
 few-shot prompt-based LLM method for longitudinal mood-state annotation of
-Reddit posts for bipolar disorder (BD) research, accepted at BESC 2026
-(International Conference on Behavioral and Social Computing, Springer).
+Reddit posts for bipolar disorder (BD) research, published in the proceedings
+of BESC 2026 (13th International Conference on Behavioural and Social
+Computing, Lecture Notes in Computer Science, vol. 17175, Springer).
 External validation uses the BD-Risk dataset (Lee et al., NAACL 2024).
+
+**Paper:** [doi:10.1007/978-981-92-6910-5_13](https://doi.org/10.1007/978-981-92-6910-5_13)
 
 ## Overview
 
@@ -120,17 +123,23 @@ MIT (see `LICENSE`).
 If you use this code or sample, please cite:
 
 > Jiefeng Lin, Koichiro Watanabe, and Shuntaro Yada.
-> *Few-Shot Prompt-Based Longitudinal Mood-State Analysis of Bipolar Disorder on Social Media.*
-> In Proceedings of the International Conference on Behavioral and Social
-> Computing (BESC 2026). Springer. To appear.
+> Few-Shot Prompt-Based Longitudinal Mood State Analysis of Bipolar Disorder on Social Media.
+> In *Behavioural and Social Computing (BESC 2026)*, Lecture Notes in Computer
+> Science, vol. 17175, pp. 221–241. Springer, Singapore, 2027.
+> https://doi.org/10.1007/978-981-92-6910-5_13
 
 ```bibtex
 @inproceedings{lin2026fewshot,
-  title     = {Few-Shot Prompt-Based Longitudinal Mood-State Analysis of Bipolar Disorder on Social Media},
+  title     = {Few-Shot Prompt-Based Longitudinal Mood State Analysis of Bipolar Disorder on Social Media},
   author    = {Lin, Jiefeng and Watanabe, Koichiro and Yada, Shuntaro},
-  booktitle = {Proceedings of the International Conference on Behavioral and Social Computing (BESC 2026)},
+  booktitle = {Behavioural and Social Computing: 13th International Conference, BESC 2026, Bangkok, Thailand, October 26--28, 2026, Proceedings, Part I},
+  editor    = {Zhang, Jianwei and Chinnasarn, Krisana and Chen, Yang and Liu, Jianquan and Aramvith, Supavadee and Li, Yidong and Xu, Guandong},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {17175},
+  pages     = {221--241},
   publisher = {Springer},
-  year      = {2026},
-  note      = {To appear}
+  address   = {Singapore},
+  year      = {2027},
+  doi       = {10.1007/978-981-92-6910-5_13}
 }
 ```
