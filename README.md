@@ -50,8 +50,7 @@ self-identified, diagnosed BD patient?) and PII de-identification of post text.
 │       ├── verify_patients.py
 │       └── deidentify.py
 ├── data/
-│   ├── demo_synthetic/           # fully synthetic demo inputs (no real PII)
-│   └── corpus_sample/            # 4 de-identified users from the BD corpus (sample only)
+│   └── demo_synthetic/           # fully synthetic demo inputs (no real PII)
 └── tests/                        # hermetic unit tests (no API/SDK required)
 ```
 
@@ -94,10 +93,8 @@ python main.py deid     # PII de-identification (prints tagged text)
 
 - `data/demo_synthetic/`: fully synthetic inputs for the runnable demo (no real
   PII); the synthetic examples mirror those documented in the prompts.
-- `data/corpus_sample/`: 4 users from the BD-labeled corpus, de-identified via
-  the de-identify prompt with metadata re-identification protection. **Sample
-  only**; the full corpus is not included here. See
-  `data/corpus_sample/README.md`.
+- The BD-labeled Reddit corpus is not released; this repository provides the
+  methodology (prompts and code) only.
 - The BD-Risk dataset (used for external validation) is NOT included; obtain it
   through the original authors' request-access process (Lee et al., NAACL 2024).
 
@@ -105,10 +102,8 @@ python main.py deid     # PII de-identification (prints tagged text)
 
 The corpus was collected under ethics approval by the Research Ethics
 Committee of the University of Tsukuba (approval no. 25-188).
-Released posts are de-identified; subreddit names, medications, diagnoses, and
-clinical content are preserved because they are essential to the task and are not
-identifying. Patient verification is LLM-based and does not constitute a clinical
-diagnosis.
+No post text from the corpus is released. Patient verification is LLM-based
+and does not constitute a clinical diagnosis.
 
 ## Acknowledgments
 
@@ -120,7 +115,7 @@ MIT (see `LICENSE`).
 
 ## Citation
 
-If you use this code or sample, please cite:
+If you use this code, please cite:
 
 > Jiefeng Lin, Koichiro Watanabe, and Shuntaro Yada.
 > Few-Shot Prompt-Based Longitudinal Mood State Analysis of Bipolar Disorder on Social Media.
