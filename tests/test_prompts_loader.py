@@ -1,15 +1,9 @@
-from pathlib import Path
-from src.prompts_loader import load_prompt, PROMPTS_DIR
+import pytest
+from src.prompts_loader import load_prompt
 
-def test_load_prompt_returns_nonempty_string():
-    text = load_prompt("batch_single")
-    assert isinstance(text, str) and len(text) > 100
 
-def test_loaded_prompt_has_no_frontmatter():
-    for name in ["batch_single", "trend_analysis", "patient_verification", "deidentify"]:
-        text = load_prompt(name)
-        assert not text.lstrip().startswith("---"), f"{name} still has frontmatter"
-
-def test_all_prompt_files_exist():
-    for name in ["batch_single", "trend_analysis", "patient_verification", "deidentify"]:
-        assert (PROMPTS_DIR / f"{name}.md").exists()
+@pytest.mark.parametrize("name", ["batch_single", "trend_analysis", "patient_verification", "deidentify"])
+def test_prompt_loads_as_plain_system_prompt(name):
+    text = load_prompt(name)
+    assert len(text) > 100
+    assert not text.lstrip().startswith("---"), f"{name} still has frontmatter"

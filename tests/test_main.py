@@ -14,7 +14,7 @@ def test_dispatch_rejects_unknown_task():
     with pytest.raises(SystemExit):
         m.dispatch("bogus")
 
-def test_model_forwards_options_to_the_step(monkeypatch, tmp_path):
+def test_model_forwards_options_to_the_step(tmp_path):
     out = tmp_path / "corpus.db"
     m.dispatch_model(["synthetic", "--out", str(out), "--authors", "2", "--periods", "2"])
     assert out.exists()

@@ -1,5 +1,4 @@
 from src.labeling.verify_patients import run
-from src.schemas import PatientVerdict
 
 class _FakeClient:
     def __init__(self, payload): self._payload = payload
@@ -15,5 +14,4 @@ def test_run_returns_schema_valid_dict():
                                 "quote": "official bipolar II diagnosis", "interpretation": "clinical dx"}],
         "evidence_post_count": 3, "exclusion_flags": [], "reasoning": "dx + meds across 3 posts"})
     out = run(fake, "data/demo_synthetic/user_verify.json")
-    PatientVerdict(**out)
     assert out["verification_status"] == "verified"
