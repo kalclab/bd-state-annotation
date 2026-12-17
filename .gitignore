@@ -5,3 +5,5 @@ __pycache__/
 data/demo_synthetic/*_output.json
 data/*_output*
 *.log
+runs/
+*.db
