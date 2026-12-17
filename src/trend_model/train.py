@@ -2,7 +2,7 @@
 
 Every period receives an out-of-fold prediction from a model that never saw
 any period of the same author. The out-of-fold predictions are scored
-against the LLM silver labels (all periods) and against the two doctors
+against the LLM pseudo-labels (all periods) and against the two doctors
 (the 50 expert-reviewed periods). Training is repeated over several seeds
 and reported as mean +/- std.
 

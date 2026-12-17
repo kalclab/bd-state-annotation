@@ -1,6 +1,6 @@
 """Zero-shot period labels from a small local LLM, with and without thinking.
 
-The model gets the labelling prompt of the silver labels (prompts/trend_analysis.md)
+The model gets the labelling prompt of the pseudo-labels (prompts/trend_analysis.md)
 as the system message and one period as the user message, in the JSON layout the
 labeller used. Posts are capped with the same per-post budget as finetune.py
 (--max-length tokens), so the model sees as much text as the fine-tuned models.

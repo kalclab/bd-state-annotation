@@ -103,7 +103,7 @@ class TextExample:
 def edge_states(db_path, periods: list[Period]) -> dict[int, tuple[int, int]]:
     """Start and end state of each period, for the auxiliary heads of --edge-weight.
 
-    Taken from the change points of the period's silver label: the state before
+    Taken from the change points of the period's pseudo-label: the state before
     the first change point and after the last one. A NO_TREND period without
     change points starts and ends in its dominant state. Other periods without
     usable change points get IGNORE (no auxiliary loss).
@@ -127,7 +127,7 @@ def edge_states(db_path, periods: list[Period]) -> dict[int, tuple[int, int]]:
 def rationales(db_path, periods: list[Period], order: str = "label_first") -> dict[int, str]:
     """Text the model learns to generate after the prompt with --rationale-weight.
 
-    Built from the silver label: trend, dominant state, the change points (as day numbers of the
+    Built from the pseudo-label: trend, dominant state, the change points (as day numbers of the
     window, like the day markers in the prompt) and the teacher's free-text summary. With
     order="label_first" the labels come first, so the hidden state the classification heads read
     is also the one that has to produce the label token; "reason_first" puts them last.

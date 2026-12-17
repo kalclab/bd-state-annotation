@@ -1,7 +1,7 @@
 """Period-level mood trend detection trained on LLM-annotated (silver) periods.
 
 Every 14-day period of a user is labelled with a trend_direction and a
-dominant_state. Two model families are trained on the silver labels and
+dominant_state. Two model families are trained on the pseudo-labels and
 evaluated against them (author-grouped cross-validation) and against the
 psychiatrist-reviewed periods:
 

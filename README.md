@@ -1,6 +1,6 @@
 # Longitudinal State Annotation for Bipolar Disorder
 
-Code and a small de-identified data sample accompanying our paper on a
+Prompts, code, and synthetic demo inputs accompanying our paper on a
 few-shot prompt-based LLM method for longitudinal mood-state annotation of
 Reddit posts for bipolar disorder (BD) research, published in the proceedings
 of BESC 2026 (13th International Conference on Behavioural and Social
@@ -38,6 +38,7 @@ self-identified, diagnosed BD patient?) and PII de-identification of post text.
 ├── main.py                       # CLI: python main.py {single|trend|verify|deid} | model <step>
 ├── pyproject.toml                # uv-based; requirements.txt as fallback
 ├── requirements.txt
+├── requirements-trend.txt
 ├── .env.example                  # provider + API key configuration
 ├── prompts/
 │   ├── batch_single.md           # per-post state classification
@@ -216,10 +217,13 @@ and `zeroshot.py` write them to `--raw-dir`, outside the repository by default.
 
 ## Ethics
 
-The corpus was collected under ethics approval by the Research Ethics
-Committee of the University of Tsukuba (approval no. 25-188).
-No post text from the corpus is released. Patient verification is LLM-based
-and does not constitute a clinical diagnosis.
+This study conducts secondary analysis of publicly available Reddit posts and
+the BD-Risk dataset. The research plan was reviewed and approved by the
+Research Ethics Committee of the Institute of Library, Information and Media
+Science, University of Tsukuba (approval no. 25-188). No corpus data,
+psychiatrist labels, or trained model weights are released; this repository
+provides only prompts, code, and synthetic demo inputs. All outputs are
+text-based estimates and do not constitute clinical diagnoses.
 
 ## Acknowledgments
 

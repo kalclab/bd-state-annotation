@@ -100,7 +100,7 @@ def main(argv=None):
             table.setdefault(name, []).append(m)
             seed_rows.setdefault(name, []).append([r for r in rows if r["record_id"] in experts])
 
-    # Reference rows: the LLM silver labels themselves and the majority class.
+    # Reference rows: the LLM pseudo-labels themselves and the majority class.
     any_rows = next(iter(load_runs(Path(args.runs[0])).values()))
     llm = [dict(r, trend_pred=r["trend_silver"], state_pred=r["state_silver"]) for r in any_rows]
     table["reference/LLM silver"] = [silver_view(llm) | expert_views(llm, experts)]
