@@ -126,6 +126,8 @@ period-level *annotation* runner, not a model step.)
 
 ```bash
 pip install -r requirements-trend.txt   # torch, transformers, peft, scikit-learn, matplotlib
+# or, with uv:
+uv sync --extra trend
 ```
 
 The `model` steps need only these packages, not the annotation dependencies.
