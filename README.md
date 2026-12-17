@@ -223,7 +223,9 @@ and does not constitute a clinical diagnosis.
 
 ## Acknowledgments
 
-This work was supported by JSPS KAKENHI Grant Number JP26K21393.
+This work was supported by JSPS KAKENHI Grant Number JP26K21393 and by the
+MHLW Health, Labour and Welfare Sciences Research Grants, Grant Number
+JPMH25IA1012.
 
 ## License
 
