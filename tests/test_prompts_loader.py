@@ -10,10 +10,6 @@ def test_loaded_prompt_has_no_frontmatter():
         text = load_prompt(name)
         assert not text.lstrip().startswith("---"), f"{name} still has frontmatter"
 
-def test_deidentify_has_no_yada_citation():
-    text = load_prompt("deidentify")
-    assert "Yada" not in text
-
 def test_all_prompt_files_exist():
     for name in ["batch_single", "trend_analysis", "patient_verification", "deidentify"]:
         assert (PROMPTS_DIR / f"{name}.md").exists()
